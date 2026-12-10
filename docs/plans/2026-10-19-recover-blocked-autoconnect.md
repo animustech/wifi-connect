@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Work in the worktree `/opt/adi/loci/wifi-connect-dev` on branch `dev`. Never push.
+- Work in the worktree `/opt/animus/loci/wifi-connect-dev` on branch `dev`. Never push.
 - No Rust changes. Never install a Rust toolchain on the Mac. Docker builds only.
 - `RECOVERY_GRACE` defaults to 30 (seconds). `NM_STATE_LOG` defaults to `/data/nm-state.log`. The cap is 1 MiB = 1048576 bytes. Past the cap, keep the newest 524288 bytes, trimmed forward to the next line start.
 - `RECONNECT_HISTORY` defaults to `/data/reconnect-history.json`, the binary's `HISTORY_FILE_PATH`. Its format is `{"last_connected":{"<ssid>":<unix_seconds>}}`.

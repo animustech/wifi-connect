@@ -6,7 +6,7 @@
 
 ## Global Constraints
 
-- Work in the worktree `/opt/adi/loci/wifi-connect-dev` on branch `dev`. Never push.
+- Work in the worktree `/opt/animus/loci/wifi-connect-dev` on branch `dev`. Never push.
 - No Rust changes. Never install a Rust toolchain on the Mac.
 - Do not change `RECONNECT_INTERVAL_MINUTES` or `PORTAL_RETRY_GAP`.
 - Scripts run under macOS bash 3.2.

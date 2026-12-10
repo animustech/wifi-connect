@@ -1,6 +1,6 @@
 # Architecture Decision Records — wifi-connect
 
-Project-scoped decisions for this repo. Cross-cutting decisions live in `/opt/adi/adr` and are linked here via `Relates-to`.
+Project-scoped decisions for this repo. Cross-cutting decisions live in `/opt/animus/adr` and are linked here via `Relates-to`.
 
 | ADR | Title | Status | Date |
 |-----|-------|--------|------|

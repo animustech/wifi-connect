@@ -1,7 +1,5 @@
-# TEMP: builds the wifi-connect binary from THIS repo's source instead of pulling
-# balena-os/wifi-connect's prebuilt release, so on-device testing actually exercises
-# in-progress fixes. Revert to the release-tarball pull (pointed at the
-# animustech/wifi-connect fork) once a fix is confirmed - see feat/reconnect history.
+# Builds the wifi-connect binary from this repository's source. The prebuilt release of
+# balena-os/wifi-connect does not have the fixes of this fork.
 #
 # rust:1.76 matches CI's pinned toolchain (.github/workflows/flowzone.yml); there is
 # no trixie-tagged rust:1.76 image, so bookworm is the closest available match to the

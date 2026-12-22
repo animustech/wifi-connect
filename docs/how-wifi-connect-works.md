@@ -13,7 +13,7 @@ step-by-step captive-portal walkthrough in the main [README](../README.md#how-it
      not by name, because under `network_mode: host` the container also sees `balena0`,
      `docker0` and `br-*`, all of which carry a global IP with nothing plugged in.
    - Otherwise it polls for a WiFi association (`iwgetid -r`) for up to
-     `WIFI_CHECK_TIMEOUT` seconds (default 300, sampled every `WIFI_CHECK_INTERVAL`,
+     `WIFI_CHECK_TIMEOUT` seconds (default 60, sampled every `WIFI_CHECK_INTERVAL`,
      default 5). That window is also a debounce: a link that drops briefly and returns is
      not worth raising a captive portal for.
    - An association to the device's *own* portal SSID (`Loci-AP-<uuid7>`) does not count.
